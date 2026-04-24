@@ -1,0 +1,73 @@
+Skipping generation step (--skip-generate).
+
+Starting benchmark...
+JSON     run 1/3: 5.578 sec
+JSON     run 2/3: 5.036 sec
+JSON     run 3/3: 4.930 sec
+Parquet  run 1/3: 0.556 sec
+Parquet  run 2/3: 0.508 sec
+Parquet  run 3/3: 0.426 sec
+
+=== Benchmark Results ===
+Rows: 1,000,000
+Extra attr columns: 20
+Measured runs: 3
+Local cores: 4
+Driver memory: 2g
+Write partitions: 16
+
+JSON:    5.036 sec (median over 3 runs)
+Parquet: 0.508 sec (median over 3 runs)
+Speedup (median): 9.92x (JSON / Parquet)
+
+JSON mean:    5.181 sec
+Parquet mean: 0.497 sec
+Speedup (mean): 10.43x
+
+JSON on-disk size:    475.93 MB (499048939 bytes)
+Parquet on-disk size: 41.80 MB (43826896 bytes)
+=== Run Context ===
+Command: benchmark.py --skip-generate --runs 3
+Parameters:
+  rows=1000000
+  attrs=20
+  runs=3
+  partitions=32
+  local_cores=4
+  driver_memory=2g
+  max_result_size=1g
+  write_partitions=16
+  base_path=data
+  json_subdir=json_bench
+  parquet_subdir=parquet_bench
+  skip_generate=True
+  clean=False
+
+Skipping generation step (--skip-generate).
+
+Starting benchmark...
+JSON     run 1/3: 5.369 sec
+JSON     run 2/3: 5.318 sec
+JSON     run 3/3: 5.183 sec
+Parquet  run 1/3: 0.586 sec
+Parquet  run 2/3: 0.536 sec
+Parquet  run 3/3: 0.450 sec
+
+=== Benchmark Results ===
+Rows: 1,000,000
+Extra attr columns: 20
+Measured runs: 3
+Local cores: 4
+Driver memory: 2g
+Write partitions: 16
+
+JSON:    5.318 sec (median over 3 runs)
+Parquet: 0.536 sec (median over 3 runs)
+Speedup (median): 9.92x (JSON / Parquet)
+
+JSON mean:    5.290 sec
+Parquet mean: 0.524 sec
+Speedup (mean): 10.10x
+
+JSON on-disk size:    475.93 MB (499048939 bytes)
+Parquet on-disk size: 41.80 MB (43826896 bytes)
